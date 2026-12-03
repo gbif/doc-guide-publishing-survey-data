@@ -23,6 +23,8 @@ The document _Guide for publishing biological survey and monitoring data to GBIF
 
 === Acknowledgements
 
+image::img/Funded_by_EU.jpg[Funded by the EU,align="center"]
+
 - The first version of this guide, released in September 2025, was produced under https://biodt.eu[the BioDT project^], which received funding from the European Union’s Horizon Europe research and innovation programme under https://doi.org/10.3030/101057437[grant agreement No 101057437^].
 - The second version of this guide, released in December 2026, was produced under https://beagle-project.eu[the BEAGLE project^], which received funding from the European Union’s Horizon Europe research and innovation programme under https://doi.org/10.3030/101288886[grant agreement No 101288886^].
 
